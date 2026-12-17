@@ -302,3 +302,10 @@ curl http://localhost:3000/api/products/prod-001
 - João Vinícius Gonçalves dos Santos
 
 **Versão:** 4.0.0 - Sprint 4 ✅
+
+---
+
+## 📌 Status e licença
+
+- **Status:** projeto acadêmico concluído (Sprint 4, v4.0.0), sem desenvolvimento ativo.
+- **Licença:** [MIT](LICENSE).
